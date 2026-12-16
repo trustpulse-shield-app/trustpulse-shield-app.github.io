@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>TrustPulse Shield — Anti-Phishing & Anti-Fraud AI</title>
-  <link rel="manifest" href="manifest.json?v=22" />
-  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=22" />
-  <link rel="apple-touch-icon" href="logo.png?v=22" />
+  <link rel="manifest" href="manifest.json?v=23" />
+  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=23" />
+  <link rel="apple-touch-icon" href="logo.png?v=23" />
   <meta name="theme-color" content="#0E1117" />
   <style>
     :root {
@@ -458,7 +458,7 @@
 <body>
   <div class="container">
     <header class="hero">
-      <img src="logo.png?v=22" alt="TrustPulse Shield" />
+      <img src="logo.png?v=23" alt="TrustPulse Shield" />
       <div class="brand">
         <div class="brand-top">TRUSTPULSE</div>
         <div class="brand-sub">SHIELD</div>
@@ -1063,8 +1063,7 @@
       let cleaned = analyzedText.trim().replace(/\s+/g, " ");
       if (cleaned.length > 260) cleaned = cleaned.slice(0, 257) + "...";
 
-      let summary = ai.available && ai.explanation ? ai.explanation.trim() : tr.defaultSummary;
-      if (summary.length > 220) summary = summary.slice(0, 217) + "...";
+      const summary = ai.available && ai.explanation ? ai.explanation.trim() : tr.defaultSummary;
 
       const action = ai.available && ai.recommended_action
         ? ai.recommended_action.trim()
