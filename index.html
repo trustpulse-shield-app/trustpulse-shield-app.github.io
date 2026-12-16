@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>TrustPulse Shield — Anti-Phishing & Anti-Fraud AI</title>
-  <link rel="manifest" href="manifest.json?v=18" />
-  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=18" />
-  <link rel="apple-touch-icon" href="logo.png?v=18" />
+  <link rel="manifest" href="manifest.json?v=19" />
+  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=19" />
+  <link rel="apple-touch-icon" href="logo.png?v=19" />
   <meta name="theme-color" content="#0E1117" />
   <style>
     :root {
@@ -310,7 +310,7 @@
       justify-content: space-between;
       flex-wrap: wrap;
       gap: 0.35rem;
-      margin-bottom: 0.45rem;
+      margin-bottom: 0.5rem;
     }
     .phone-num {
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
@@ -325,21 +325,18 @@
       border-radius: 999px;
       padding: 0.12rem 0.55rem;
     }
-    .phone-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-    }
     .lookup-btn {
       display: inline-flex;
       align-items: center;
-      gap: 0.25rem;
+      justify-content: center;
+      gap: 0.35rem;
+      width: 100%;
       background: var(--surface);
       color: var(--accent);
       border: 1px solid var(--border);
       border-radius: 8px;
-      padding: 0.3rem 0.6rem;
-      font-size: 0.78rem;
+      padding: 0.42rem 0.75rem;
+      font-size: 0.82rem;
       font-weight: 700;
       text-decoration: none;
     }
@@ -461,7 +458,7 @@
 <body>
   <div class="container">
     <header class="hero">
-      <img src="logo.png?v=18" alt="TrustPulse Shield" />
+      <img src="logo.png?v=19" alt="TrustPulse Shield" />
       <div class="brand">
         <div class="brand-top">TRUSTPULSE</div>
         <div class="brand-sub">SHIELD</div>
@@ -543,7 +540,7 @@
         tabText: "💬 Messaggio, Email o Numero",
         tabOcr: "📸 Screenshot / Fattura",
         textHeading: "Incolla il testo sospetto o il numero di telefono da verificare",
-        textPlaceholder: "Esempio: 'AVVISO BANCA: Il tuo conto è stato sospeso...' oppure incolla un numero di telefono (es. +39 02... o +243...)...",
+        textPlaceholder: "Esempio: 'AVVISO BANCA: Il tuo conto è stato sospeso...' oppure incolla un numero di telefono (es. +39 02... o +216...)...",
         btnScan: "🛡️ Avvia Scansione",
         btnClear: "🗑️ Svuota",
         ocrHeading: "Carica uno screenshot WhatsApp, SMS, email o fattura",
@@ -578,10 +575,8 @@
         cardTechTitle: "🔍 Controlli Tecnici (URL, Numeri & IBAN)",
         techClean: "Nessun dominio sospetto, link ingannevole o IBAN anomalo rilevato.",
         urlsLabel: "Link estratti:",
-        phonesLabel: "📞 Numeri telefonici rilevati (controlla segnalazioni):",
-        btnTellows: "🔎 Tellows",
-        btnChiChiama: "🔎 ChiChiama",
-        btnGoogleNum: "🌐 Google",
+        phonesLabel: "📞 Numero telefonico rilevato:",
+        btnTellows: "🔎 Leggi recensioni su Tellows",
         ocrSummary: "📝 Testo estratto dallo screenshot",
         shareTitle: "📤 Condividi l'esito",
         btnCopy: "📋 Copia testo",
@@ -599,7 +594,7 @@
         defaultSummary: "Verifica completata tramite analisi tecnica e AI.",
         defaultAction: "Non cliccare su link sospetti e verifica sempre tramite canali ufficiali.",
         howTitle: "ℹ️ Come Funziona & Privacy",
-        howBody: `<p><strong>1. Controllo Tecnico Profondo:</strong> analizza link, domini appena registrati, estensioni a rischio, IBAN e prefissi telefonici (esteri o a sovrapprezzo).</p><p><strong>2. Intelligenza Artificiale Contestuale:</strong> riconosce anche le truffe senza link (come <em>"Ciao mamma ho rotto il telefono"</em>, finto CEO o <em>callback phishing</em>).</p><p style="margin-bottom:0;"><strong>🔒 Privacy:</strong> nessun testo, numero o immagine viene salvato.</p>`,
+        howBody: `<p><strong>1. Controllo Tecnico Profondo:</strong> analizza link, domini appena registrati, estensioni a rischio, IBAN e prefissi telefonici (esteri o a sovrapprezzo) con rimando diretto alle recensioni su Tellows.</p><p><strong>2. Intelligenza Artificiale Contestuale:</strong> riconosce anche le truffe senza link (come <em>"Ciao mamma ho rotto il telefono"</em>, finto CEO o <em>callback phishing</em>).</p><p style="margin-bottom:0;"><strong>🔒 Privacy:</strong> nessun testo, numero o immagine viene salvato.</p>`,
         supportText: `<strong>Ti è utile TrustPulse Shield?</strong><br />L'app è gratuita per tutti: un piccolo contributo aiuta a coprire i costi AI e migliorare lo scudo.`,
         supportBtn: "❤️ SUPPORTA L'APP",
         footer: `🛡️ <strong>TrustPulse Shield</strong> — Strumento di supporto alla prevenzione delle frodi digitali. In caso di dubbio su operazioni bancarie, contatta sempre la tua banca tramite i canali ufficiali.`
@@ -644,10 +639,8 @@
         cardTechTitle: "🔍 Technical Checks (URLs, Numbers & IBAN)",
         techClean: "No suspicious domains, deceptive links, or anomalous IBANs detected.",
         urlsLabel: "Extracted links:",
-        phonesLabel: "📞 Detected phone numbers (check reports):",
-        btnTellows: "🔎 Tellows",
-        btnChiChiama: "🔎 ChiChiama",
-        btnGoogleNum: "🌐 Google",
+        phonesLabel: "📞 Detected phone number:",
+        btnTellows: "🔎 Read reviews on Tellows",
         ocrSummary: "📝 Text extracted from screenshot",
         shareTitle: "📤 Share result",
         btnCopy: "📋 Copy text",
@@ -665,7 +658,7 @@
         defaultSummary: "Verification completed through technical and AI analysis.",
         defaultAction: "Do not click suspicious links and always verify via official channels.",
         howTitle: "ℹ️ How It Works & Privacy",
-        howBody: `<p><strong>1. Deep Technical Check:</strong> inspects links, newly registered domains, risky extensions, IBANs, and phone prefixes (foreign or premium-rate).</p><p><strong>2. Contextual AI:</strong> detects scams even without links (such as <em>"Hi Mom, I broke my phone"</em>, fake CEO, or callback phishing).</p><p style="margin-bottom:0;"><strong>🔒 Privacy:</strong> no text, phone number, or image is ever stored.</p>`,
+        howBody: `<p><strong>1. Deep Technical Check:</strong> inspects links, newly registered domains, risky extensions, IBANs, and phone prefixes with direct Tellows review lookup.</p><p><strong>2. Contextual AI:</strong> detects scams even without links (such as <em>"Hi Mom, I broke my phone"</em>, fake CEO, or callback phishing).</p><p style="margin-bottom:0;"><strong>🔒 Privacy:</strong> no text, phone number, or image is ever stored.</p>`,
         supportText: `<strong>Is TrustPulse Shield useful to you?</strong><br />The app is free for everyone: a small contribution helps cover AI costs and improve the shield.`,
         supportBtn: "❤️ SUPPORT THE APP",
         footer: `🛡️ <strong>TrustPulse Shield</strong> — Digital fraud prevention support tool. When in doubt about banking transactions, always contact your bank via official channels.`
@@ -710,10 +703,8 @@
         cardTechTitle: "🔍 Controles Técnicos (URL, Números e IBAN)",
         techClean: "No se detectaron dominios sospechosos, enlaces engañosos ni IBAN anómalos.",
         urlsLabel: "Enlaces extraídos:",
-        phonesLabel: "📞 Números detectados (consultar reportes):",
-        btnTellows: "🔎 Tellows",
-        btnChiChiama: "🔎 ChiChiama",
-        btnGoogleNum: "🌐 Google",
+        phonesLabel: "📞 Número telefónico detectado:",
+        btnTellows: "🔎 Leer reseñas en Tellows",
         ocrSummary: "📝 Texto extraído de la captura",
         shareTitle: "📤 Compartir resultado",
         btnCopy: "📋 Copiar texto",
@@ -731,7 +722,7 @@
         defaultSummary: "Verificación completada mediante análisis técnico e IA.",
         defaultAction: "No hagas clic en enlaces sospechosos y verifica siempre por canales oficiales.",
         howTitle: "ℹ️ Cómo Funciona y Privacidad",
-        howBody: `<p><strong>1. Control Técnico Profundo:</strong> analiza enlaces, dominios recién registrados, extensiones de riesgo, IBAN y prefijos telefónicos.</p><p><strong>2. IA Contextual:</strong> detecta estafas incluso sin enlaces (como <em>"Hola mamá, se me rompió el teléfono"</em> o callback phishing).</p><p style="margin-bottom:0;"><strong>🔒 Privacidad:</strong> no se guarda ningún texto, número ni imagen.</p>`,
+        howBody: `<p><strong>1. Control Técnico Profundo:</strong> analiza enlaces, dominios recién registrados, extensiones de riesgo, IBAN y prefijos telefónicos con acceso directo a las reseñas en Tellows.</p><p><strong>2. IA Contextual:</strong> detecta estafas incluso sin enlaces (como <em>"Hola mamá, se me rompió el teléfono"</em> o callback phishing).</p><p style="margin-bottom:0;"><strong>🔒 Privacidad:</strong> no se guarda ningún texto, número ni imagen.</p>`,
         supportText: `<strong>¿Te resulta útil TrustPulse Shield?</strong><br />La app es gratuita para todos: una pequeña contribución ayuda a cubrir los costes de IA y mejorar el escudo.`,
         supportBtn: "❤️ APOYAR LA APP",
         footer: `🛡️ <strong>TrustPulse Shield</strong> — Herramienta de apoyo para prevenir fraudes digitales. Ante cualquier duda bancaria, contacta siempre con tu banco por canales oficiales.`
@@ -776,10 +767,8 @@
         cardTechTitle: "🔍 Contrôles Techniques (URL, Numéros & IBAN)",
         techClean: "Aucun domaine suspect, lien trompeur ou IBAN anormal détecté.",
         urlsLabel: "Liens extraits :",
-        phonesLabel: "📞 Numéros détectés (vérifier les signalements) :",
-        btnTellows: "🔎 Tellows",
-        btnChiChiama: "🔎 ChiChiama",
-        btnGoogleNum: "🌐 Google",
+        phonesLabel: "📞 Numéro de téléphone détecté :",
+        btnTellows: "🔎 Lire les avis sur Tellows",
         ocrSummary: "📝 Texte extrait de la capture",
         shareTitle: "📤 Partager le résultat",
         btnCopy: "📋 Copier le texte",
@@ -797,7 +786,7 @@
         defaultSummary: "Vérification effectuée par analyse technique et IA.",
         defaultAction: "Ne cliquez pas sur les liens suspects et vérifiez toujours via les canaux officiels.",
         howTitle: "ℹ️ Fonctionnement & Confidentialité",
-        howBody: `<p><strong>1. Contrôle Technique Approfondi :</strong> analyse les liens, domaines récents, extensions à risque, IBAN et indicatifs téléphoniques.</p><p><strong>2. IA Contextuelle :</strong> détecte aussi les arnaques sans lien (comme <em>« Coucou maman j'ai cassé mon téléphone »</em> ou callback phishing).</p><p style="margin-bottom:0;"><strong>🔒 Confidentialité :</strong> aucun texte, numéro ni image n'est conservé.</p>`,
+        howBody: `<p><strong>1. Contrôle Technique Approfondi :</strong> analyse les liens, domaines récents, extensions à risque, IBAN et indicatifs téléphoniques avec accès direct aux avis sur Tellows.</p><p><strong>2. IA Contextuelle :</strong> détecte aussi les arnaques sans lien (comme <em>« Coucou maman j'ai cassé mon téléphone »</em> ou callback phishing).</p><p style="margin-bottom:0;"><strong>🔒 Confidentialité :</strong> aucun texte, numéro ni image n'est conservé.</p>`,
         supportText: `<strong>TrustPulse Shield vous est utile ?</strong><br />L'application est gratuite pour tous : une petite contribution aide à couvrir les coûts d'IA et à améliorer le bouclier.`,
         supportBtn: "❤️ SOUTENIR L'APP",
         footer: `🛡️ <strong>TrustPulse Shield</strong> — Outil d'aide à la prévention des fraudes numériques. En cas de doute bancaire, contactez toujours votre banque par les canaux officiels.`
@@ -842,10 +831,8 @@
         cardTechTitle: "🔍 Technische Prüfungen (URLs, Nummern & IBAN)",
         techClean: "Keine verdächtigen Domains, irreführenden Links oder auffälligen IBANs erkannt.",
         urlsLabel: "Extrahierte Links:",
-        phonesLabel: "📞 Erkannte Rufnummern (Bewertungen prüfen):",
-        btnTellows: "🔎 Tellows",
-        btnChiChiama: "🔎 ChiChiama",
-        btnGoogleNum: "🌐 Google",
+        phonesLabel: "📞 Erkannte Rufnummer:",
+        btnTellows: "🔎 Bewertungen auf Tellows lesen",
         ocrSummary: "📝 Aus dem Screenshot extrahierter Text",
         shareTitle: "📤 Ergebnis teilen",
         btnCopy: "📋 Text kopieren",
@@ -863,7 +850,7 @@
         defaultSummary: "Prüfung durch technische Analyse und KI abgeschlossen.",
         defaultAction: "Klicke nicht auf verdächtige Links und prüfe alles über offizielle Kanäle.",
         howTitle: "ℹ️ Funktionsweise & Datenschutz",
-        howBody: `<p><strong>1. Tiefe Technische Prüfung:</strong> prüft Links, neu registrierte Domains, riskante Endungen, IBANs und Telefonvorwahlen.</p><p><strong>2. Kontextuelle KI:</strong> erkennt Betrug auch ohne Links (z. B. <em>„Hallo Mama, mein Handy ist kaputt“</em> oder Callback-Phishing).</p><p style="margin-bottom:0;"><strong>🔒 Datenschutz:</strong> Es werden weder Texte, Nummern noch Bilder gespeichert.</p>`,
+        howBody: `<p><strong>1. Tiefe Technische Prüfung:</strong> prüft Links, neu registrierte Domains, riskante Endungen, IBANs und Telefonvorwahlen mit direktem Link zu den Tellows-Bewertungen.</p><p><strong>2. Kontextuelle KI:</strong> erkennt Betrug auch ohne Links (z. B. <em>„Hallo Mama, mein Handy ist kaputt“</em> oder Callback-Phishing).</p><p style="margin-bottom:0;"><strong>🔒 Datenschutz:</strong> Es werden weder Texte, Nummern noch Bilder gespeichert.</p>`,
         supportText: `<strong>Ist TrustPulse Shield hilfreich für dich?</strong><br />Die App ist für alle kostenlos: Ein kleiner Beitrag hilft, die KI-Kosten zu decken und den Schutz zu verbessern.`,
         supportBtn: "❤️ APP UNTERSTÜTZEN",
         footer: `🛡️ <strong>TrustPulse Shield</strong> — Unterstützung zur Prävention digitaler Betrugsversuche. Kontaktiere bei Bankfragen immer deine Bank über offizielle Kanäle.`
@@ -1137,11 +1124,7 @@
                 <span class="phone-num">${escapeHtml(p.display)}</span>
                 <span class="phone-type">${escapeHtml(p.type_label)}</span>
               </div>
-              <div class="phone-links">
-                <a href="${escapeHtml(p.tellows_url)}" target="_blank" rel="noopener noreferrer" class="lookup-btn">${tr.btnTellows}</a>
-                <a href="${escapeHtml(p.chichiama_url)}" target="_blank" rel="noopener noreferrer" class="lookup-btn">${tr.btnChiChiama}</a>
-                <a href="${escapeHtml(p.google_url)}" target="_blank" rel="noopener noreferrer" class="lookup-btn">${tr.btnGoogleNum}</a>
-              </div>
+              <a href="${escapeHtml(p.tellows_url)}" target="_blank" rel="noopener noreferrer" class="lookup-btn">${tr.btnTellows}</a>
             </div>
           `).join("")}</div>`
         : "";
