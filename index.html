@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>TrustPulse Shield — Anti-Phishing & Anti-Fraud AI</title>
-  <link rel="manifest" href="manifest.json?v=20" />
-  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=20" />
-  <link rel="apple-touch-icon" href="logo.png?v=20" />
+  <link rel="manifest" href="manifest.json?v=21" />
+  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=21" />
+  <link rel="apple-touch-icon" href="logo.png?v=21" />
   <meta name="theme-color" content="#0E1117" />
   <style>
     :root {
@@ -458,7 +458,7 @@
 <body>
   <div class="container">
     <header class="hero">
-      <img src="logo.png?v=20" alt="TrustPulse Shield" />
+      <img src="logo.png?v=21" alt="TrustPulse Shield" />
       <div class="brand">
         <div class="brand-top">TRUSTPULSE</div>
         <div class="brand-sub">SHIELD</div>
@@ -587,6 +587,7 @@
         shareMsgLabel: "📩 Contenuto verificato:",
         shareAnalysisLabel: "🔍 Analisi:",
         shareAdviceLabel: "💡 Consiglio:",
+        shareCta: "🔎 Verifica anche tu messaggi, link e numeri sospetti (apri o installa l'app gratis):",
         shareHashtags: "#TrustPulseShield #AntiTruffa #SicurezzaDigitale",
         badgeLow: (s) => `✅ CONTROLLO SUPERATO (${s}/10)`,
         badgeMed: (s) => `⚠️ RICHIEDE VERIFICA (${s}/10)`,
@@ -651,6 +652,7 @@
         shareMsgLabel: "📩 Checked content:",
         shareAnalysisLabel: "🔍 Analysis:",
         shareAdviceLabel: "💡 Advice:",
+        shareCta: "🔎 Check suspicious messages, links, and numbers yourself (open or install the free web app):",
         shareHashtags: "#TrustPulseShield #AntiScam #DigitalSecurity",
         badgeLow: (s) => `✅ CHECK PASSED (${s}/10)`,
         badgeMed: (s) => `⚠️ VERIFICATION NEEDED (${s}/10)`,
@@ -715,6 +717,7 @@
         shareMsgLabel: "📩 Contenido verificado:",
         shareAnalysisLabel: "🔍 Análisis:",
         shareAdviceLabel: "💡 Consejo:",
+        shareCta: "🔎 Verifica tú también mensajes, enlaces y números sospechosos (abre o instala la app gratis):",
         shareHashtags: "#TrustPulseShield #AntiEstafa #SeguridadDigital",
         badgeLow: (s) => `✅ CONTROL SUPERADO (${s}/10)`,
         badgeMed: (s) => `⚠️ REQUIERE VERIFICACIÓN (${s}/10)`,
@@ -779,6 +782,7 @@
         shareMsgLabel: "📩 Contenu vérifié :",
         shareAnalysisLabel: "🔍 Analyse :",
         shareAdviceLabel: "💡 Conseil :",
+        shareCta: "🔎 Vérifiez vous aussi les messages, liens et numéros suspects (ouvrez ou installez l'app gratuite) :",
         shareHashtags: "#TrustPulseShield #AntiArnaque #SécuritéNumérique",
         badgeLow: (s) => `✅ CONTRÔLE RÉUSSI (${s}/10)`,
         badgeMed: (s) => `⚠️ VÉRIFICATION REQUISE (${s}/10)`,
@@ -843,6 +847,7 @@
         shareMsgLabel: "📩 Geprüfter Inhalt:",
         shareAnalysisLabel: "🔍 Analyse:",
         shareAdviceLabel: "💡 Empfehlung:",
+        shareCta: "🔎 Prüfe selbst verdächtige Nachrichten, Links und Nummern (kostenlose Web-App öffnen oder installieren):",
         shareHashtags: "#TrustPulseShield #AntiBetrug #DigitaleSicherheit",
         badgeLow: (s) => `✅ PRÜFUNG BESTANDEN (${s}/10)`,
         badgeMed: (s) => `⚠️ PRÜFUNG ERFORDERLICH (${s}/10)`,
@@ -1065,7 +1070,7 @@
         ? ai.recommended_action.trim()
         : tr.defaultAction;
 
-      return `${tr.shareHeader}\n${tr.shareOutcome} ${badge}\n${tr.shareCat} ${category}\n\n${tr.shareMsgLabel}\n"${cleaned}"\n\n${tr.shareAnalysisLabel} ${summary}\n\n${tr.shareAdviceLabel} ${action}\n\n${tr.shareHashtags}`;
+      return `${tr.shareHeader}\n${tr.shareOutcome} ${badge}\n${tr.shareCat} ${category}\n\n${tr.shareMsgLabel}\n"${cleaned}"\n\n${tr.shareAnalysisLabel} ${summary}\n\n${tr.shareAdviceLabel} ${action}\n\n${tr.shareCta}\n${APP_PUBLIC_URL}\n\n${tr.shareHashtags}`;
     }
 
     function renderResults(data, analyzedText, shouldScroll = true) {
