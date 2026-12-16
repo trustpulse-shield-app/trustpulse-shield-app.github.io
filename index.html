@@ -4,9 +4,9 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
   <title>TrustPulse Shield — Anti-Phishing & Anti-Fraud AI</title>
-  <link rel="manifest" href="manifest.json?v=19" />
-  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=19" />
-  <link rel="apple-touch-icon" href="logo.png?v=19" />
+  <link rel="manifest" href="manifest.json?v=20" />
+  <link rel="icon" type="image/png" sizes="512x512" href="logo.png?v=20" />
+  <link rel="apple-touch-icon" href="logo.png?v=20" />
   <meta name="theme-color" content="#0E1117" />
   <style>
     :root {
@@ -458,7 +458,7 @@
 <body>
   <div class="container">
     <header class="hero">
-      <img src="logo.png?v=19" alt="TrustPulse Shield" />
+      <img src="logo.png?v=20" alt="TrustPulse Shield" />
       <div class="brand">
         <div class="brand-top">TRUSTPULSE</div>
         <div class="brand-sub">SHIELD</div>
@@ -1076,6 +1076,7 @@
       const finalStr = formatTenScale(finalScore);
       const aiStr = ai.available ? `${formatTenScale(ai.ai_risk_score)}/10` : "N/D";
       const techStr = `${formatTenScale(techScore)}/10`;
+      const showTriggers = finalScore >= 35;
 
       let verdictClass = "verdict-low";
       let verdictTitle = tr.verdictLowTitle(finalStr);
@@ -1101,11 +1102,11 @@
         ? `<details style="margin:0 0 1rem 0;"><summary>${tr.ocrSummary}</summary><pre class="share-pre">${escapeHtml(data.extracted_text)}</pre></details>`
         : "";
 
-      const triggersHtml = (ai.psychological_triggers || []).length
+      const triggersHtml = showTriggers && (ai.psychological_triggers || []).length
         ? `<div style="margin-top:0.6rem;"><strong>${tr.triggersLabel}</strong><div>${ai.psychological_triggers.map(item => `<span class="pill-tag">🎯 ${escapeHtml(item)}</span>`).join("")}</div></div>`
         : "";
 
-      const b2bHtml = (ai.b2b_flags || []).length
+      const b2bHtml = showTriggers && (ai.b2b_flags || []).length
         ? `<div style="margin-top:0.6rem;"><strong>${tr.b2bLabel}</strong><div>${ai.b2b_flags.map(f => `<span class="pill-warn">🏢 ${escapeHtml(f)}</span>`).join("")}</div></div>`
         : "";
 
